@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #container {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <pre class="mermaid">
+graph TD
+    classDef actor fill:#e0f2fe,stroke:#0284c7,stroke-width:2px,font-weight:bold;
+    classDef usecase fill:#f8fafc,stroke:#334155,stroke-width:1.5px,rx:20px,ry:20px;
+
+    Teknisi["fa:fa-user Teknisi IT Operations"]:::actor
+    Supervisor["fa:fa-user Supervisor IT"]:::actor
+
+    subgraph "Sistem Inventarisasi & Monitoring CCTV PT Bukit Asam Tbk"
+        UC1(["Dasbor Ringkasan Aset CCTV"]):::usecase
+        UC2(["Kelola Inventaris CCTV (CRUD)"]):::usecase
+        UC3(["Pembaruan Cepat Status (Quick Update)"]):::usecase
+        UC4(["Filter Tab (Semua, Biasa, Thermal/PTZ)"]):::usecase
+        UC5(["Pencarian Multi-Parameter & Status"]):::usecase
+        UC6(["Ekspor Data Inventaris ke Excel (.xlsx)"]):::usecase
+        UC7(["Impor Massal Data Cerdas (Smart Import)"]):::usecase
+        UC8(["Kelola Log Aktivitas Pemeliharaan"]):::usecase
+        UC9(["Otomasi Laporan PM Resmi (Cetak PDF A4)"]):::usecase
+        UC10(["Sinkronisasi Snapshot Kamera (API/Bot)"]):::usecase
+    end
+
+    Teknisi --> UC1
+    Teknisi --> UC2
+    Teknisi --> UC3
+    Teknisi --> UC4
+    Teknisi --> UC5
+    Teknisi --> UC6
+    Teknisi --> UC7
+    Teknisi --> UC8
+    Teknisi --> UC9
+    Teknisi --> UC10
+
+    Supervisor --> UC1
+    Supervisor --> UC4
+    Supervisor --> UC6
+    Supervisor --> UC9
+        </pre>
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: { useMaxWidth: false, htmlLabels: true },
+            sequence: { useMaxWidth: false }
+        });
+    </script>
+</body>
+</html>

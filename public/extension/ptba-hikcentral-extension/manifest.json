@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "PTBA HikCentral Auto-Capture",
+  "version": "1.0",
+  "description": "Otomatis memasang bot Auto-Capture PTBA pada portal CCTV HikCentral tanpa perlu buka console F12",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://103.149.191.223/*",
+        "http://103.149.191.223/*"
+      ],
+      "js": ["hikcentral_bot.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}
+

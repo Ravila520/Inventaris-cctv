@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #container {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <pre class="mermaid">
+flowchart TD
+    classDef nodeStyle fill:#f8fafc,stroke:#334155,stroke-width:1.5px;
+    classDef startEnd fill:#0f172a,stroke:#0f172a,color:#fff,font-weight:bold;
+
+    Start([Mulai]):::startEnd --> A[Pengguna mengakses halaman Laporan PM]:::nodeStyle
+    A --> B[Pilih parameter periode laporan e.g. November 2026]:::nodeStyle
+    B --> C[Klik tombol Cetak PDF]:::nodeStyle
+    C --> D[Kirim GET request ke /reports/print?period=November+2026]:::nodeStyle
+    D --> E[CctvController kueri cctv_devices: 24 Thermal & 126 Biasa]:::nodeStyle
+    E --> F[ActivityLogController kueri tabel activity_logs periode terpilih]:::nodeStyle
+    F --> G[Suntikkan data ke Blade View reports/print.blade.php]:::nodeStyle
+    G --> H[Mesin Blade render dokumen berbasis CSS Paged Media A4 Standard]:::nodeStyle
+    H --> I[JavaScript mendeteksi auto=1 & memicu window.print]:::nodeStyle
+    I --> J[Dialog cetak sistem operasi muncul Save as PDF / Print fisik]:::nodeStyle
+    J --> EndNode([Selesai]):::startEnd
+        </pre>
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: { useMaxWidth: false, htmlLabels: true },
+            sequence: { useMaxWidth: false }
+        });
+    </script>
+</body>
+</html>

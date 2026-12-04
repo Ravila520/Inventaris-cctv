@@ -1,0 +1,1352 @@
+[
+  {
+    "camera_name": "GOR RTH 01",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Berangau",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "36%"
+  },
+  {
+    "camera_name": "GOR RTH 02",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Berangau",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "36%"
+  },
+  {
+    "camera_name": "GOR RTH 03",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Berangau",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "36%"
+  },
+  {
+    "camera_name": "GOR RTH 04",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Berangau",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "36%"
+  },
+  {
+    "camera_name": "Derti MCC",
+    "ip_address": "10.7.1.7",
+    "area_zone": "Dermaga Kertapati",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "65%"
+  },
+  {
+    "camera_name": "Derti PORTAL",
+    "ip_address": "10.7.1.7",
+    "area_zone": "Dermaga Kertapati",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "61%"
+  },
+  {
+    "camera_name": "Derti PTZ DERMAGA",
+    "ip_address": "10.7.1.7",
+    "area_zone": "Dermaga Kertapati",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Derti WS",
+    "ip_address": "10.7.1.7",
+    "area_zone": "Dermaga Kertapati",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "PIT 2",
+    "ip_address": "10.4.4.203",
+    "area_zone": "ETLE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "56%"
+  },
+  {
+    "camera_name": "PIT-3",
+    "ip_address": "10.4.4.201",
+    "area_zone": "ETLE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "76%"
+  },
+  {
+    "camera_name": "KANTOR ASSESSMENT",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Kantor Area 1",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "KANTOR P2I",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Kantor Area 1",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Portal keluar Kantor",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Kantor Area 1",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Pos Security Kantor",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Kantor Area 1",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Genset Baru",
+    "ip_address": "10.1.1.58",
+    "area_zone": "Kantor Area 2",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CHF1 CC10 [1]",
+    "ip_address": "10.3.2.210",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Offline",
+    "last_checked": "0%"
+  },
+  {
+    "camera_name": "CHF1 CC10 [2]",
+    "ip_address": "10.3.3.145",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "62%"
+  },
+  {
+    "camera_name": "Gudang HANDAK TAL",
+    "ip_address": "10.3.3.183",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Gudang HANDAK TAL [Thermal]",
+    "ip_address": "10.3.3.178",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Gudang HANDAK TAL [Thermal]",
+    "ip_address": "10.3.3.178",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Jalan Masuk Parkiran TAL",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Jalan Masuk Pool BANKO",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "5%"
+  },
+  {
+    "camera_name": "JEMBATAN KERETA LAMA 1",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "97%"
+  },
+  {
+    "camera_name": "JEMBATAN KERETA LAMA 2",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "97%"
+  },
+  {
+    "camera_name": "MCC TAL [1]",
+    "ip_address": "10.3.2.231",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MCC TAL [1] [Thermal]",
+    "ip_address": "10.3.2.230",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MCC TAL [1] [Thermal]",
+    "ip_address": "10.3.2.230",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MCC TAL [2]",
+    "ip_address": "10.3.2.242",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MCC TAL [2] [Thermal]",
+    "ip_address": "10.3.2.240",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MCC TAL [2] [Thermal]",
+    "ip_address": "10.3.2.240",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MCC TAL [6]",
+    "ip_address": "10.3.3.147",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MSS BANKO",
+    "ip_address": "10.3.3.79",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MSS TAL",
+    "ip_address": "10.3.3.51",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "36%"
+  },
+  {
+    "camera_name": "PARKIR MOTOR BANKO",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "5%"
+  },
+  {
+    "camera_name": "PARKIR MOTOR TAL 01",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "PARKIRAN ATM TAL",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Parkiran dalam Banko",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "5%"
+  },
+  {
+    "camera_name": "PARKIRAN MOTOR TAL 02",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "PLTU BANKO",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "97%"
+  },
+  {
+    "camera_name": "POOL MOBIL BANKO",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "97%"
+  },
+  {
+    "camera_name": "POS MASUK P. MOTOR BANKO",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "97%"
+  },
+  {
+    "camera_name": "POS PARKIRAN TAL",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "SIMPANG 5 TAL",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "1%"
+  },
+  {
+    "camera_name": "SIMPANG 5 TAL",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "0%"
+  },
+  {
+    "camera_name": "SIMPANG 5 TAL",
+    "ip_address": "10.2.5.156",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "1%"
+  },
+  {
+    "camera_name": "TOWER MSF",
+    "ip_address": "10.4.3.204",
+    "area_zone": "Man Pengamanan",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Offline",
+    "last_checked": "0%"
+  },
+  {
+    "camera_name": "Gerbang Belakang Masjid Jamik",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Masjid",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "JALAN MASUK MASJID JAMIK",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Masjid",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "PARKIR MOTOR MASJID JAMIK",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Masjid",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "PARKIRAN MASJID JAMI",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Masjid",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "PARKIRAN MOBIL MASJID JAMIK",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Masjid",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TAMAN MASJID JAMI",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Masjid",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "WESEL 04",
+    "ip_address": "10.3.3.83",
+    "area_zone": "PAB Angbat",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Offline",
+    "last_checked": "0%"
+  },
+  {
+    "camera_name": "WESEL 05",
+    "ip_address": "10.3.3.86",
+    "area_zone": "PAB Angbat",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Offline",
+    "last_checked": "0%"
+  },
+  {
+    "camera_name": "Rec Hall Belakang",
+    "ip_address": "10.4.2.215",
+    "area_zone": "Perkim Area 3",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Offline",
+    "last_checked": "1%"
+  },
+  {
+    "camera_name": "Rec Hall Dalam",
+    "ip_address": "10.4.2.213",
+    "area_zone": "Perkim Area 3",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "POS Arah Keluar Tanah Putih",
+    "ip_address": "10.2.5.146",
+    "area_zone": "Perkim POS Utama",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "POS Arah Masuk Tanah Putih",
+    "ip_address": "10.2.5.146",
+    "area_zone": "Perkim POS Utama",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "POS Keluar Tanah Putih",
+    "ip_address": "10.2.5.146",
+    "area_zone": "Perkim POS Utama",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "POS Masuk Tanah Putih",
+    "ip_address": "10.2.5.146",
+    "area_zone": "Perkim POS Utama",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Crusher Quary Banko",
+    "ip_address": "10.3.3.132",
+    "area_zone": "Quary Mining",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "48%"
+  },
+  {
+    "camera_name": "Club House",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "JALAN PINUS LINGKAR TENGAH",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "JALAN WARU",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "34%"
+  },
+  {
+    "camera_name": "PARKIRAN GSG BARU",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "9%"
+  },
+  {
+    "camera_name": "POS MASUK GSG BARU",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "POS SECURITY RUMAH DIREKSI",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "RECREATION HALL",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "RUMAH DIREKSI",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Offline",
+    "last_checked": "0%"
+  },
+  {
+    "camera_name": "Simpang 4 tembesu",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "SIMPANG JALAN CEMARA",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "SIMPANG JALAN MERBAU",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "SIMPANG LINGKAR BAWAH",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "SIMPANG PALM",
+    "ip_address": "10.2.5.157",
+    "area_zone": "Tanah Putih",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "27%"
+  },
+  {
+    "camera_name": "CHF SS8 WS",
+    "ip_address": "10.4.4.205",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "94%"
+  },
+  {
+    "camera_name": "CHF1 CC11 Elv.56",
+    "ip_address": "10.3.2.204",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "93%"
+  },
+  {
+    "camera_name": "CHF1 CC12",
+    "ip_address": "10.3.3.185",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CHF2 CC07 Magnet",
+    "ip_address": "10.3.3.66",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CHF3 CV06 [1]",
+    "ip_address": "10.3.3.136",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "90%"
+  },
+  {
+    "camera_name": "CHF3 CV06 [2]",
+    "ip_address": "10.3.3.137",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "90%"
+  },
+  {
+    "camera_name": "CHF3 CV06 [3]",
+    "ip_address": "10.3.3.141",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "98%"
+  },
+  {
+    "camera_name": "CHF3 CV06 [4]",
+    "ip_address": "10.3.3.140",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "98%"
+  },
+  {
+    "camera_name": "CHF4 CV21 [Tail]",
+    "ip_address": "10.3.5.110",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "CHF4 CV21 CV22",
+    "ip_address": "10.3.3.192",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "91%"
+  },
+  {
+    "camera_name": "CHF4 CV22 [Tail]",
+    "ip_address": "10.3.5.189",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "CHF4 CV26 Magnet",
+    "ip_address": "10.3.3.146",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CHF4 CV27",
+    "ip_address": "10.3.3.135",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CHF5 CV503 BP4",
+    "ip_address": "10.3.3.72",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CHF5 CV505 [1]",
+    "ip_address": "10.3.3.73",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "90%"
+  },
+  {
+    "camera_name": "CHF5 CV505 [2]",
+    "ip_address": "10.3.3.74",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "90%"
+  },
+  {
+    "camera_name": "CSA Coal Rehandling BANKO [1]",
+    "ip_address": "10.3.3.119",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CSA Coal Rehandling BANKO [2]",
+    "ip_address": "10.3.3.120",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "CSA PIT 3 [1]",
+    "ip_address": "10.3.3.53",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "94%"
+  },
+  {
+    "camera_name": "CSA PIT 3 [2]",
+    "ip_address": "10.3.3.54",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "94%"
+  },
+  {
+    "camera_name": "Dump Hopper 3",
+    "ip_address": "10.3.3.70",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "87%"
+  },
+  {
+    "camera_name": "Dump Hopper 4",
+    "ip_address": "10.3.5.214",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 4 - SBR 2 [CC02]",
+    "ip_address": "10.3.5.234",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 4 - SBR 2 [OUT]",
+    "ip_address": "10.3.5.213",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 4 - SBR 2 [RF]",
+    "ip_address": "10.3.5.250",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 4 - SBR 3 [CC02]",
+    "ip_address": "10.3.5.188",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 4 - SBR 3 [OUT]",
+    "ip_address": "10.3.5.243",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 4 - SBR 3 [RF]",
+    "ip_address": "10.3.5.251",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Dump Hopper 5",
+    "ip_address": "10.3.8.150",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "98%"
+  },
+  {
+    "camera_name": "Dump Hopper 5 - SBR 4",
+    "ip_address": "10.3.8.237",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "86%"
+  },
+  {
+    "camera_name": "INPIT TAL",
+    "ip_address": "10.3.3.68",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "87%"
+  },
+  {
+    "camera_name": "JT CDP",
+    "ip_address": "10.3.3.130",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "JT DH3",
+    "ip_address": "10.3.3.129",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "90%"
+  },
+  {
+    "camera_name": "JT DH4",
+    "ip_address": "10.3.5.209",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "MSS - Cap. Bank Room [1]",
+    "ip_address": "10.3.3.214",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MSS - Cap. Bank Room [2]",
+    "ip_address": "10.3.3.213",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MSS - Switch Gear Room [1]",
+    "ip_address": "10.3.3.143",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MSS - Switch Gear Room [2]",
+    "ip_address": "10.3.3.212",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "MSS TAL - COS",
+    "ip_address": "10.3.1.212",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "88%"
+  },
+  {
+    "camera_name": "MSS TAL - Trafo",
+    "ip_address": "10.3.1.246",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "88%"
+  },
+  {
+    "camera_name": "PIT 2 BANKO",
+    "ip_address": "10.3.3.82",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "80%"
+  },
+  {
+    "camera_name": "PIT 3 BANKO",
+    "ip_address": "10.3.3.81",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "78%"
+  },
+  {
+    "camera_name": "PIT TAL UTARA",
+    "ip_address": "10.3.3.69",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "79%"
+  },
+  {
+    "camera_name": "Stockpile 1 TAL [2]",
+    "ip_address": "10.3.2.219",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 2 TAL [1]",
+    "ip_address": "10.3.2.238",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 2 TAL [2]",
+    "ip_address": "10.3.2.237",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 2 TAL [3]",
+    "ip_address": "10.3.2.237",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 3 BANKO [1]",
+    "ip_address": "10.3.3.201",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "87%"
+  },
+  {
+    "camera_name": "Stockpile 3 BANKO [2]",
+    "ip_address": "10.3.3.201",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "90%"
+  },
+  {
+    "camera_name": "Stockpile 4 BANKO [1]",
+    "ip_address": "10.3.3.211",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 4 BANKO [2]",
+    "ip_address": "10.3.3.210",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 4 BANKO [3]",
+    "ip_address": "10.3.3.210",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "Stockpile 5 BANKO",
+    "ip_address": "10.3.8.120",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "77%"
+  },
+  {
+    "camera_name": "Stockpile CHF SS8",
+    "ip_address": "10.4.4.231",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "93%"
+  },
+  {
+    "camera_name": "Stockpile CHF SS8 [Thermal]",
+    "ip_address": "10.4.4.231",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "93%"
+  },
+  {
+    "camera_name": "Stockpile LS DH4",
+    "ip_address": "10.3.5.216",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "Stockpile LS DH4 [Thermal]",
+    "ip_address": "10.3.5.216",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Thermal",
+    "status": "Online",
+    "last_checked": "85%"
+  },
+  {
+    "camera_name": "TLS 101 [1]",
+    "ip_address": "10.3.3.219",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 101 [3]",
+    "ip_address": "10.3.3.221",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 102 Chute",
+    "ip_address": "10.3.2.217",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 102 Hydraulic",
+    "ip_address": "10.3.2.227",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 102 Spoor IN",
+    "ip_address": "10.3.2.244",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 102 Spoor OUT",
+    "ip_address": "10.3.2.229",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 102 Weight Bin",
+    "ip_address": "10.3.2.226",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 103 Hydraulic",
+    "ip_address": "10.3.3.222",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "98%"
+  },
+  {
+    "camera_name": "TLS 103 Spoor IN",
+    "ip_address": "10.3.3.60",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "97%"
+  },
+  {
+    "camera_name": "TLS 103 Spoor OUT",
+    "ip_address": "10.3.3.59",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "98%"
+  },
+  {
+    "camera_name": "TLS 103 Weight Bin",
+    "ip_address": "10.3.3.223",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "98%"
+  },
+  {
+    "camera_name": "TLS 104 Hydraulic",
+    "ip_address": "10.3.5.226",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 104 Spoor IN",
+    "ip_address": "10.3.5.204",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 104 Spoor OUT",
+    "ip_address": "10.3.5.207",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "24%"
+  },
+  {
+    "camera_name": "TLS 105 Hydraulic",
+    "ip_address": "10.3.8.205",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 105 Spoor IN",
+    "ip_address": "10.3.8.235",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 105 Spoor OUT",
+    "ip_address": "10.3.8.234",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 105 Weight Bin",
+    "ip_address": "10.3.8.206",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "99%"
+  },
+  {
+    "camera_name": "TLS 3,4,5",
+    "ip_address": "10.3.2.205",
+    "area_zone": "UPTE",
+    "device_model": null,
+    "camera_type": "Biasa",
+    "status": "Online",
+    "last_checked": "96%"
+  }
+]

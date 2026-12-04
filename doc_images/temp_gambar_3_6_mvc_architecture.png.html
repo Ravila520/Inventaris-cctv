@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #container {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <pre class="mermaid">
+graph TD
+    classDef client fill:#f1f5f9,stroke:#475569,stroke-width:2px;
+    classDef router fill:#fef3c7,stroke:#d97706,stroke-width:2px;
+    classDef ctrl fill:#e0f2fe,stroke:#0284c7,stroke-width:2px;
+    classDef model fill:#dcfce7,stroke:#16a34a,stroke-width:2px;
+    classDef view fill:#fce7f3,stroke:#db2777,stroke-width:2px;
+    classDef db fill:#ede9fe,stroke:#7c3aed,stroke-width:2px;
+
+    User["Pengguna (Teknisi / Supervisor)"]:::client
+    Browser["Web Browser (Chrome / Edge)"]:::client
+
+    subgraph "Kerangka Kerja Laravel 11 (MVC)"
+        Routes["Routing (routes/web.php)"]:::router
+        
+        subgraph "Controller Layer"
+            CctvCtrl["CctvController.php"]:::ctrl
+            ActCtrl["ActivityLogController.php"]:::ctrl
+            Services["Services: SimpleExcelWriter & Reader"]:::ctrl
+        end
+
+        subgraph "Model Layer (Eloquent ORM)"
+            ModelCctv["CctvDevice.php (scopeOrdered)"]:::model
+            ModelAct["ActivityLog.php"]:::model
+        end
+
+        subgraph "Presentation Layer (Blade Views)"
+            Layout["layouts/app.blade.php"]:::view
+            DashView["dashboard.blade.php"]:::view
+            CctvView["cctv/index.blade.php"]:::view
+            PrintView["reports/print.blade.php"]:::view
+        end
+    end
+
+    Database[(Database MySQL / MariaDB)]:::db
+
+    User --> Browser
+    Browser -- "HTTP Request (GET/POST/DELETE)" --> Routes
+    Routes --> CctvCtrl
+    Routes --> ActCtrl
+
+    CctvCtrl <--> ModelCctv
+    CctvCtrl <--> Services
+    ActCtrl <--> ModelAct
+
+    ModelCctv <--> Database
+    ModelAct <--> Database
+
+    CctvCtrl --> DashView
+    CctvCtrl --> CctvView
+    CctvCtrl --> PrintView
+    ActCtrl --> Layout
+
+    DashView --> Browser
+    CctvView -- "JSON Response (AJAX Quick Update)" --> Browser
+    PrintView -- "A4 Print View / PDF Stream" --> Browser
+        </pre>
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: { useMaxWidth: false, htmlLabels: true },
+            sequence: { useMaxWidth: false }
+        });
+    </script>
+</body>
+</html>

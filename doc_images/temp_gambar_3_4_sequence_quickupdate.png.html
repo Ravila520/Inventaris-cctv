@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #container {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <pre class="mermaid">
+sequenceDiagram
+    autonumber
+    actor Teknisi as Teknisi IT
+    participant View as cctv/index.blade.php
+    participant JS as JavaScript Fetch API
+    participant Controller as CctvController
+    participant Model as CctvDevice Model
+    participant DB as MySQL Database
+
+    Teknisi->>View: Ubah status operasional (Online / Offline)
+    View->>JS: Trigger event change
+    JS->>Controller: POST /cctv/quick-update (id, field, value, _token)
+    Controller->>Controller: Validasi field & value
+    alt Validasi Berhasil
+        Controller->>Model: findOrFail(id)
+        Model->>DB: SELECT * FROM cctv_devices WHERE id = ?
+        DB-->>Model: Return record data kamera
+        Controller->>Model: Set status/rate & save()
+        Model->>DB: UPDATE cctv_devices SET status=?, updated_at=?
+        DB-->>Model: Update OK
+        Controller-->>JS: JSON { success: true, message: "Berhasil diperbarui" }
+        JS-->>View: Update CSS class badge (Hijau / Merah) & munculkan Toast
+        View-->>Teknisi: Tampilan tabel terbarui seketika tanpa refresh
+    else Validasi Gagal
+        Controller-->>JS: JSON { success: false, errors: [...] }
+        JS-->>View: Munculkan notifikasi kesalahan
+    end
+        </pre>
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: { useMaxWidth: false, htmlLabels: true },
+            sequence: { useMaxWidth: false }
+        });
+    </script>
+</body>
+</html>

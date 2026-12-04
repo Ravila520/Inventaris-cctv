@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #container {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <pre class="mermaid">
+erDiagram
+    cctv_devices {
+        BIGINT id PK "Auto Increment"
+        VARCHAR camera_name "Nama Unit Kamera"
+        VARCHAR ip_address "Alamat IP IPv4"
+        VARCHAR area_zone "Lokasi / Zona Tambang"
+        VARCHAR device_model "Model Perangkat Hikvision"
+        ENUM camera_type "'Biasa', 'Thermal'"
+        ENUM status "'Online', 'Offline'"
+        VARCHAR last_checked "Availability Rate / Waktu"
+        VARCHAR image_path "Direktori Foto Snapshot"
+        TIMESTAMP created_at "Waktu Input Data"
+        TIMESTAMP updated_at "Waktu Update Terakhir"
+    }
+
+    activity_logs {
+        BIGINT id PK "Auto Increment"
+        VARCHAR technician_name "Nama Teknisi Pelaksana"
+        DATE activity_date "Tanggal Pelaksanaan PM"
+        TEXT activity_description "Uraian Teknis Pemeliharaan"
+        TEXT remarks "Hasil Evaluasi / Catatan"
+        VARCHAR period "Periode Laporan e.g. November 2026"
+        TIMESTAMP created_at "Waktu Pencatatan"
+        TIMESTAMP updated_at "Waktu Update Terakhir"
+    }
+
+    cctv_devices ||--o{ activity_logs : "didokumentasikan dalam periode PM"
+        </pre>
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: { useMaxWidth: false, htmlLabels: true },
+            sequence: { useMaxWidth: false }
+        });
+    </script>
+</body>
+</html>
